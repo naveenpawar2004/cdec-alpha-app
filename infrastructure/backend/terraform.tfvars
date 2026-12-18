@@ -1,5 +1,3 @@
-# Copy to terraform.tfvars. Do not commit terraform.tfvars.
-
 aws_region   = "us-east-1"
 environment  = "dev"
 project_name = "cdec-alpha"
