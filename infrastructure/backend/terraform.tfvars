@@ -3,7 +3,6 @@ environment  = "dev"
 project_name = "cdec-alpha"
 cluster_name = "cdec-eks-dev"
 
-# VPC — change AZ names for your region
 vpc_cidr             = "10.0.0.0/16"
 public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
 private_subnet_cidrs = ["10.0.10.0/24", "10.0.20.0/24"]
@@ -11,7 +10,6 @@ availability_zones   = ["us-east-1a", "us-east-1b"]
 
 single_nat_gateway = true
 
-# EKS
 kubernetes_version  = "1.34"
 node_instance_types = ["c7i-flex.large"]
 desired_size        = 2
@@ -30,7 +28,6 @@ additional_tags = {
   Owner = "platform-team"
 }
 
-# ALB Ingress — AWS Load Balancer Controller + API ingress
 enable_alb_ingress  = true
 ingress_host        = "api.naveens.buzz"
 acm_certificate_arn = "arn:aws:acm:us-east-1:262387763876:certificate/1f6ae0a5-cf05-4d06-8718-fb7deff32935"
